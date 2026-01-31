@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Thorn & Feather</title>
+  <meta name="description" content="Thorn & Feather — ritual-inspired beauty care and small-batch goods." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <div class="nav">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>Thorn & Feather</span>
+        </a>
+        <div class="navlinks">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="contact.html">Contact</a>
+          <button class="btn cartBtn" data-open-cart aria-label="Open cart">
+            Cart <span class="cartCount" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <div class="heroCard">
+        <div class="heroMedia" role="img" aria-label="Thorn & Feather hero image"></div>
+        <div class="heroContent">
+          <div class="heroInner">
+            <div class="kicker">Small-batch • Ritual-inspired • Beauty care</div>
+            <h1 class="heroTitle">Modern ritual goods with an old-soul glow.</h1>
+            <p class="heroSub">
+              Thorn & Feather creates intention-led beauty care and apothecary-style essentials:
+              made to cleanse the day, soften the skin, and set your space.
+            </p>
+            <div class="heroActions">
+              <a class="btn primary" href="products.html">Shop the collection</a>
+              <a class="btn" href="#creator">Meet the creator</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="sectionTitle">
+        <h2>Signature Vibes</h2>
+        <span class="badge">Witchy • Vintage • Luxe</span>
+      </div>
+
+      <div class="cardGrid">
+        <div class="card">
+          <div class="cardInner">
+            <h3>Purify</h3>
+            <p>Clean scents and reset rituals — for body, room, and spirit.</p>
+          </div>
+          <div class="divider"></div>
+          <div class="cardInner">
+            <p class="small">Candles • mists • bath soaks</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="cardInner">
+            <h3>Bless</h3>
+            <p>Soft touch, warm glow, and daily care you’ll actually use.</p>
+          </div>
+          <div class="divider"></div>
+          <div class="cardInner">
+            <p class="small">Body oils • balms • scrubs</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="cardInner">
+            <h3>Manifest</h3>
+            <p>Little luxuries that help you show up on purpose.</p>
+          </div>
+          <div class="divider"></div>
+          <div class="cardInner">
+            <p class="small">Intention sets • gift bundles</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="creator">
+      <div class="sectionTitle">
+        <h2>About the Creator</h2>
+      </div>
+
+      <div class="card" style="background: var(--panel2);">
+        <div class="cardInner">
+          <h3>Hi, I’m (Your Name)</h3>
+          <p>
+            I started Thorn & Feather as a place for ritual-inspired beauty — the kind you can feel.
+            Every product begins with a mood: cleansing, comfort, protection, or glow.
+            Small-batch, intentionally crafted, and made to look beautiful on your shelf.
+          </p>
+          <p class="small" style="margin-top:10px;">
+            Customize this section with your real story: where you’re based, what inspired the brand,
+            and the values you care about (clean ingredients, cruelty-free, vegan, etc.).
+          </p>
+          <div style="margin-top:14px; display:flex; gap:10px; flex-wrap:wrap;">
+            <a class="btn primary" href="products.html">Browse products</a>
+            <a class="btn" href="contact.html">Wholesale / questions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sectionTitle">
+        <h2>Featured Products</h2>
+        <a class="btn" href="products.html">View all</a>
+      </div>
+      <div id="productsGrid" class="cardGrid"></div>
+    </section>
+
+    <footer class="footer">
+      <div class="footerInner">
+        <div>© <span id="year"></span> Thorn & Feather</div>
+        <div class="small">Handmade goods • Never leave candles unattended</div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Cart Drawer -->
+  <div class="drawerOverlay" id="drawerOverlay"></div>
+  <aside class="drawer" id="drawer" aria-label="Cart drawer">
+    <div class="drawerHeader">
+      <div style="font-weight:900; letter-spacing:1px;">Your Cart</div>
+      <button class="btn" id="closeCart" aria-label="Close cart">Close</button>
+    </div>
+    <div class="drawerBody" id="cartBody"></div>
+    <div class="drawerFooter">
+      <div class="cartRow">
+        <div class="small">Total</div>
+        <div style="font-weight:900; color:var(--gold2);" id="cartTotal">$0.00</div>
+      </div>
+      <button class="btn primary" id="checkoutBtn">Checkout</button>
+      <div class="note">
+        Checkout currently sends an order email (easy swap to Shopify/Stripe when ready).
+      </div>
+    </div>
+  </aside>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script src="products.js"></script>
+  <script src="shop.js"></script>
+</body>
+</html>
